@@ -1,0 +1,15 @@
+# Python build and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-*/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.local.yaml
+
+# WorkBuddy workspace state
+.workbuddy/
